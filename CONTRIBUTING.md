@@ -25,3 +25,13 @@ Depois dos testes no commit de destino, confira a lista de arquivos, crie a tag 
 ## Dados sensíveis
 
 Nunca inclua credenciais reais, bases das Chaves, sessões, arquivos de configuração pessoais ou logs privados em issues, testes ou commits. Use apenas identificadores e valores fictícios. Se um segredo real for exposto, revogue-o no provedor.
+
+## Verificar um pull request
+
+Para mantenedores com Node.js 24 e GitHub CLI autenticada, o comando abaixo verifica um PR a partir de um checkout limpo no commit correspondente. Use uma cópia confiável e revise o código do script antes de executá-lo.
+
+~~~sh
+npm run pr:merge -- --pr 123
+~~~
+
+Sem a opção **--merge**, a verificação é somente leitura. Com essa opção, o comando solicita um squash merge ao GitHub, condicionado ao mesmo commit. O script confirma o repositório, a base, o estado do PR, as revisões exigidas, o resultado de todos os checks e a execução do GitHub Actions no commit. Não usa privilégios administrativos.
