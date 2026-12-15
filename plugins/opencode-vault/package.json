@@ -1,0 +1,21 @@
+{
+  "name": "opencode-vault",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./vault.ts",
+    "./tui": "./tui.tsx",
+    "./gui-experimental": "./gui.cjs"
+  },
+  "description": "Cofre de logins e chaves de API para OpenCode V2 no macOS",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dinhogehm/opencode-plugins.git",
+    "directory": "plugins/opencode-vault"
+  },
+  "scripts": {
+    "test": "./test.sh"
+  }
+}

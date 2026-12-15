@@ -1,0 +1,8 @@
+{
+  "name": "opencode-plugins",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "pr:merge": "node scripts/verify-pr.mjs"
+  }
+}
